@@ -7,7 +7,8 @@
     "Quantity": 1,
     "WorkflowInstanceId": "WF93d6080d15",
     "Status": "Cancelled",
-    "CreatedOn": "2026-11-02T10:44:56.0004985Z"
+    "CreatedOn": "2026-11-02T10:44:56.0004985Z",
+    "CreatedBy": "admin@smartevent.test.com"
   },
   {
     "RegistrationId": "REG1b50b2c44",
@@ -16,8 +17,9 @@
     "AttendeeEmail": "slmsam@test.com",
     "Quantity": 10,
     "WorkflowInstanceId": "WF2fcd394138",
-    "Status": "Pending",
-    "CreatedOn": "2026-11-17T12:39:13.1399483Z"
+    "Status": "Waitlisted",
+    "CreatedOn": "2026-11-17T12:39:13.1399483Z",
+    "CreatedBy": "admin@smartevent.test.com"
   },
   {
     "RegistrationId": "REG634547a62",
@@ -26,177 +28,63 @@
     "AttendeeEmail": "sssam@test.com",
     "Quantity": 10,
     "WorkflowInstanceId": "WF7d69ca8264",
-    "Status": "Reserved",
-    "CreatedOn": "2026-11-17T12:39:13.1399483Z"
+    "Status": "Confirmed",
+    "CreatedOn": "2026-11-17T12:39:13.1399483Z",
+    "CreatedBy": "admin@smartevent.test.com"
   },
   {
-    "RegistrationId": "REG667872f6a",
+    "RegistrationId": "REGd9521ed40",
     "EventId": "EVT1003",
-    "AttendeeName": "semuser",
-    "AttendeeEmail": "semuser@test.com",
+    "AttendeeName": "azure cloud user 09",
+    "AttendeeEmail": "azureclouduser09@test.com",
+    "Quantity": 1,
+    "WorkflowInstanceId": "WF4633210305",
+    "Status": "Confirmed",
+    "CreatedOn": "2026-11-25T08:12:02.6167073Z",
+    "CreatedBy": "admin@smartevent.test.com"
+  },
+  {
+    "RegistrationId": "REG97d75b625",
+    "EventId": "EVT1003",
+    "AttendeeName": "smarteventuser05",
+    "AttendeeEmail": "smarteventuser05@test.com",
+    "Quantity": 1,
+    "WorkflowInstanceId": "WFc39a91932b",
+    "Status": "Confirmed",
+    "CreatedOn": "2026-11-25T08:37:31.3217961Z",
+    "CreatedBy": "admin@smartevent.test.com"
+  },
+  {
+    "RegistrationId": "REG73ba22371",
+    "EventId": "EVT1003",
+    "AttendeeName": "smartuser02",
+    "AttendeeEmail": "smartuser02@test.com",
     "Quantity": 3,
-    "WorkflowInstanceId": "WF5b30d8da75",
-    "Status": "Started",
-    "CreatedOn": "2026-11-18T19:01:12.2571515Z"
+    "WorkflowInstanceId": "WF97776b4098",
+    "Status": "Cancelled",
+    "CreatedOn": "2026-11-25T08:45:47.5967679Z",
+    "CreatedBy": "admin@smartevent.test.com"
   },
   {
-    "RegistrationId": "REG2a32b95b7",
+    "RegistrationId": "REGbb4436830",
     "EventId": "EVT1003",
-    "AttendeeName": "semuser",
-    "AttendeeEmail": "semuserevent@test.com",
-    "Quantity": 10,
-    "WorkflowInstanceId": "WFe909c70f1a",
-    "Status": "Reserved",
-    "CreatedOn": "2026-11-19T13:50:26.1995491Z"
-  },
-  {
-    "RegistrationId": "REG0b4a18426",
-    "EventId": "EVT1003",
-    "AttendeeName": "semeventuser",
-    "AttendeeEmail": "semeventuser@test.com",
-    "Quantity": 1,
-    "WorkflowInstanceId": "WFe45b1e81c2",
-    "Status": "Reserved",
-    "CreatedOn": "2026-11-20T05:06:43.2678293Z"
-  },
-  {
-    "RegistrationId": "REG9474cdc1b",
-    "EventId": "EVT1001",
-    "AttendeeName": "semazureuser",
-    "AttendeeEmail": "semazureuser@test.com",
-    "Quantity": 1,
-    "WorkflowInstanceId": "WF279db7bed0",
-    "Status": "Reserved",
-    "CreatedOn": "2026-11-20T05:11:19.5211526Z"
-  },
-  {
-    "RegistrationId": "REGb54a5a12b",
-    "EventId": "EVT1001",
-    "AttendeeName": "semazure01user",
-    "AttendeeEmail": "semazureuser01@test.com",
-    "Quantity": 1,
-    "WorkflowInstanceId": "WF363acba382",
-    "Status": "Reserved",
-    "CreatedOn": "2026-11-20T05:15:16.4824114Z"
-  },
-  {
-    "RegistrationId": "REGfd1c0fecc",
-    "EventId": "EVT1001",
-    "AttendeeName": "semuser001",
-    "AttendeeEmail": "semuser001@test.com",
+    "AttendeeName": "smartuser04",
+    "AttendeeEmail": "smartuser04@test.com",
     "Quantity": 4,
-    "WorkflowInstanceId": "WFb76ad8a15b",
-    "Status": "Reserved",
-    "CreatedOn": "2026-11-20T05:32:17.1300568Z"
+    "WorkflowInstanceId": "WFa0e956885d",
+    "Status": "Cancelled",
+    "CreatedOn": "2026-11-25T08:48:27.8361689Z",
+    "CreatedBy": "admin@smartevent.test.com"
   },
   {
-    "RegistrationId": "REG01c59b22b",
+    "RegistrationId": "REG05e5389ba",
     "EventId": "EVT1003",
-    "AttendeeName": "workshopuser",
-    "AttendeeEmail": "semworkshopuser@test.com",
-    "Quantity": 1,
-    "WorkflowInstanceId": "WFb5708e30f3",
-    "Status": "Started",
-    "CreatedOn": "2026-11-20T06:11:38.4676785Z"
-  },
-  {
-    "RegistrationId": "REG4583ca8b7",
-    "EventId": "EVT1003",
-    "AttendeeName": "workshopsemuser",
-    "AttendeeEmail": "semworkshopuser01@test.com",
-    "Quantity": 1,
-    "WorkflowInstanceId": "WFef64981305",
-    "Status": "Started",
-    "CreatedOn": "2026-11-20T06:12:19.9770983Z"
-  },
-  {
-    "RegistrationId": "REG356819d06",
-    "EventId": "EVT1001",
-    "AttendeeName": "azurecloudattendee",
-    "AttendeeEmail": "azurecloudattendee01@test.com",
-    "Quantity": 10,
-    "WorkflowInstanceId": "WFe8ee475b12",
-    "Status": "Reserved",
-    "CreatedOn": "2026-11-20T06:20:55.7573154Z"
-  },
-  {
-    "RegistrationId": "REG3f131ed55",
-    "EventId": "EVT1001",
-    "AttendeeName": "azurecloudatt02",
-    "AttendeeEmail": "azurecloudattendee02@test.com",
+    "AttendeeName": "smart event mgmt user",
+    "AttendeeEmail": "smarevnt02@test.com",
     "Quantity": 5,
-    "WorkflowInstanceId": "WF1939d3e5ec",
-    "Status": "Started",
-    "CreatedOn": "2026-11-20T06:57:43.2330738Z"
-  },
-  {
-    "RegistrationId": "REGf7f0fea8a",
-    "EventId": "EVT1001",
-    "AttendeeName": "azurecloudatt03",
-    "AttendeeEmail": "azurecloudattendee03@test.com",
-    "Quantity": 5,
-    "WorkflowInstanceId": "WFb85632dc94",
-    "Status": "Reserved",
-    "CreatedOn": "2026-11-20T07:00:16.3616058Z"
-  },
-  {
-    "RegistrationId": "REG67784ab9f",
-    "EventId": "EVT1001",
-    "AttendeeName": "azure cloud user 03",
-    "AttendeeEmail": "azureclouduser@test.com",
-    "Quantity": 4,
-    "WorkflowInstanceId": "WF609b6f73af",
-    "Status": "Reserved",
-    "CreatedOn": "2026-11-20T08:32:05.1994603Z"
-  },
-  {
-    "RegistrationId": "REG27a281275",
-    "EventId": "EVT1001",
-    "AttendeeName": "testuser",
-    "AttendeeEmail": "testuser01@test.com",
-    "Quantity": 1,
-    "WorkflowInstanceId": "WF9a8bc10f84",
-    "Status": "Reserved",
-    "CreatedOn": "2026-11-20T09:04:07.5226292Z"
-  },
-  {
-    "RegistrationId": "REG351e1e70a",
-    "EventId": "EVT1001",
-    "AttendeeName": "azure cloud user 04",
-    "AttendeeEmail": "azureclouduser04@test.com",
-    "Quantity": 5,
-    "WorkflowInstanceId": "WF3cc9c3a780",
-    "Status": "Reserved",
-    "CreatedOn": "2026-11-23T07:33:15.194227Z"
-  },
-  {
-    "RegistrationId": "REG3031a97ab",
-    "EventId": "EVT1001",
-    "AttendeeName": "azure cloud user 05",
-    "AttendeeEmail": "azureclouduser05@test.com",
-    "Quantity": 5,
-    "WorkflowInstanceId": "WF6adba74836",
-    "Status": "Reserved",
-    "CreatedOn": "2026-11-23T07:33:52.4905077Z"
-  },
-  {
-    "RegistrationId": "REGe4a5c3ce9",
-    "EventId": "EVT1001",
-    "AttendeeName": "azure cloud user 06",
-    "AttendeeEmail": "azureclouduser06@test.com",
-    "Quantity": 5,
-    "WorkflowInstanceId": "WFa320e2d247",
-    "Status": "Reserved",
-    "CreatedOn": "2026-11-23T07:36:37.1804852Z"
-  },
-  {
-    "RegistrationId": "REG810d453fc",
-    "EventId": "EVT1001",
-    "AttendeeName": "azure cloud user 07",
-    "AttendeeEmail": "azureclouduser07@test.com",
-    "Quantity": 4,
-    "WorkflowInstanceId": "WFebdc51d878",
-    "Status": "Reserved",
-    "CreatedOn": "2026-11-23T07:46:35.6277005Z"
+    "WorkflowInstanceId": "WF70b9b1cdb4",
+    "Status": "Cancelled",
+    "CreatedOn": "2026-11-25T12:35:28.9987214Z",
+    "CreatedBy": "admin@smartevent.test.com"
   }
 ]
