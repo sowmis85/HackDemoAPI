@@ -17,9 +17,9 @@ public class EventFixture
             .RuleFor(e => e.Description, f => f.Lorem.Paragraph())
             .RuleFor(e => e.StartDate, f => f.Date.Future())
             .RuleFor(e => e.Location, f => f.Address.City())          
-            .RuleFor(e => e.Category, f => f.PickRandom(new[] { "1", "2", "3" }))
+            .RuleFor(e => e.Category, f => f.PickRandom(new[] { "Workshop", "Conference", "Training" }))
             .RuleFor(e => e.Status, f => f.PickRandom(new[] { "Waitlisted", "Confirmed", "Cancelled" }))
-            .RuleFor(e => e.Capacity, f => f.Random.Int(1, 100));
+            .RuleFor(e => e.Capacity, f => f.Random.Int(1, 1000));
     }
 
     /// <summary>
