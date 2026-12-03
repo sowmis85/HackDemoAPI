@@ -4,12 +4,12 @@
 # https://aka.ms/yaml
 resources:
   pipelines:
-    - pipeline: infraPipeline           # Internal alias used within this YAML
+    - pipeline: HackDemoInfra           # Internal alias used within this YAML
       source: HackDemoInfra             # Exact name of your infra pipeline in Azure DevOps
       trigger:
         branches:
           include:
-            - main                      # Triggers only when infra succeeds on 'main'
+            - master                      # Triggers only when infra succeeds on 'main'
             
 trigger:
 - master
