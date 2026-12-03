@@ -2,7 +2,15 @@
 # Start with a minimal pipeline that you can customize to build and deploy your code.
 # Add steps that build, run tests, deploy, and more:
 # https://aka.ms/yaml
-
+resources:
+  pipelines:
+    - pipeline: infraPipeline           # Internal alias used within this YAML
+      source: HackDemoInfra             # Exact name of your infra pipeline in Azure DevOps
+      trigger:
+        branches:
+          include:
+            - main                      # Triggers only when infra succeeds on 'main'
+            
 trigger:
 - master
 
